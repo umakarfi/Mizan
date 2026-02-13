@@ -1,0 +1,6 @@
+﻿# Mizan App Rules
+- Architecture: Offline-first, React Native (Expo).
+- Database: Local SQLite only. No Supabase or external APIs.
+- UI Style: Islamic Excellence (Emerald, Gold, Dark Mode).
+- Performance: High-speed local queries. Use Memoization for the Radar Chart.
+- Hierarchy: Always refer to the '15 Dimensions' framework for logic.
